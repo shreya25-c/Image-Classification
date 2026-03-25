@@ -10,7 +10,7 @@ device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 
 # ---> UPDATE THESE TWO LINES <---
 # Use the exact same folder path you used in your training script
-dataset_path = r'E:\image project\archive1' 
+dataset_path = r'E:\archive1' 
 # Type the name of the picture you want to test here
 test_image_path = 't1.png' 
 
